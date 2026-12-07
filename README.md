@@ -1,2 +1,9 @@
-# atelier-mile.github.io
+# Atelier MILE
+
 Atelier MILE 公式サイト
+
+**主婦が考える、主婦のためのアプリ。**
+
+毎日の暮らしを、もっと楽に。
+
+主婦だからこそ気づける不便を、AIと技術を活用して解決する。
